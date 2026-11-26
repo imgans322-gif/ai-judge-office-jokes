@@ -1,1 +1,2 @@
-print("Our office Wi-Fi drops whenever someone says 'quick sync' — finally, a feedback tool that tells the truth.")
+# A tiny tribute to office technology
+print("Our office printer has perfect timing: it breaks exactly five minutes before every presentation.")
