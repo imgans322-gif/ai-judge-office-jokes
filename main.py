@@ -1,1 +1,1 @@
-print("Our office printer only breaks under pressure — the only employee here who knows when to stop.")
+print("Our office Wi-Fi drops whenever someone says 'quick sync' — finally, a feedback tool that tells the truth.")
